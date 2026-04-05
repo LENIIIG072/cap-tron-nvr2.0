@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>plastron2</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Pass Saisonnière</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Inscription</h2>
+<form id="registerForm">
+  <input type="text" id="username" placeholder="Nom d'utilisateur" required>
+  <input type="password" id="password" placeholder="Mot de passe" required>
+  <button type="submit">S'inscrire</button>
+</form>
+
+<h2>Connexion</h2>
+<form id="loginForm">
+  <input type="text" id="loginUsername" placeholder="Nom d'utilisateur" required>
+  <input type="password" id="loginPassword" placeholder="Mot de passe" required>
+  <button type="submit">Se connecter</button>
+</form>
+
+<p id="message"></p>
+<p id="announcementArea" style="font-family:Impact; color:black; font-size:20px;"></p>
+
+<div id="welcomeBox" style="display:none;">
+  <h2 id="welcomeText"></h2>
+
+  <button id="btnLogout">Se déconnecter</button>
+  
+  <div id="redeem">
+    <span style="color:green;font-weight:bold;">Redeem code :</span>
+    <input type="text" id="redeemCode" placeholder="Entrez votre code">
+    <button id="btnRedeem">Valider</button>
+  </div>
+
+  <!-- Section Informations -->
+  <div id="infoBox">
+    <h3>Informations</h3>
+    <p id="infoUser">User name : </p>
+    <p id="infoPass">Pass saisonnière : </p>
+    <p id="infoCoins">Coins : </p>
+  </div>
+
+  <!-- Section Ton compte -->
+  <div id="accountBox">
+    <h3>Ton compte</h3>
+    <p id="accountName">Mon nom : (nom d'utilisateur)</p>
+    <p id="accountPassword">Mot de passe : ********</p>
+    <p id="accountEmail">Email : (non défini)</p>
+
+    <hr>
+
+    <button id="btnRallye">Acheter un rallye</button>
+    <button id="btnInventory">Inventaire</button>
+
+    <div id="inventoryBox" style="display:none;">
+      <h4>Inventaire</h4>
+      <ul id="inventoryList"></ul>
+    </div>
+  </div>
+</div>
+
+<!-- Admin Panel -->
+<div id="adminPanel" style="display:none; border:2px solid red; padding:10px; margin-top:20px;">
+  <h3>Admin Panel</h3>
+  <button id="btnResetAdmin">Effacer toutes les données</button>
+  
+  <h4>Annonce globale</h4>
+  <input type="text" id="globalAnnouncement" placeholder="Écrire une annonce">
+  <button id="btnSendAnnouncement">Envoyer annonce</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

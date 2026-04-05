@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  text-align: center;
+  margin: 20px;
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+input, button {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  cursor: pointer;
+}
+
+#welcomeBox {
+  display: none;
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 400px;
+}
+
+.btn {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-purple { background: purple; }
+.btn-yellow { background: goldenrod; }
+.btn-blue { background: #007BFF; }
+.btn-green { background: green; }
+
+.yellowText { color: goldenrod; font-weight: bold; }
+
+/* Effet glitch violet */
+.glitch {
+  color: violet;
+  font-weight: bold;
+  position: relative;
+  animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+  0% { text-shadow: 2px 2px violet; }
+  25% { text-shadow: -2px -2px purple; }
+  50% { text-shadow: 2px -2px magenta; }
+  75% { text-shadow: -2px 2px violet; }
+  100% { text-shadow: 2px 2px purple; }
+}
+
+#infoBox {
+  border: 2px solid #007BFF;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: left;
+  background: #f9f9ff;
+}
+.rainbowText {
+  background: linear-gradient(270deg, red, orange, yellow, green, blue, indigo, violet);
+  background-size: 1400% 1400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbow 8s ease infinite;
+}
+
+@keyframes rainbow {
+  0% {background-position:0% 50%}
+  50% {background-position:100% 50%}
+  100% {background-position:0% 50%}
+}
